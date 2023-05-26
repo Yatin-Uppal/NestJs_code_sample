@@ -28,7 +28,6 @@ lerna-debug.log*
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -40,5 +39,5 @@ package-lock.json
 
 # compodoc
 documentation
-.env
 yarn.lock
+config.bat
